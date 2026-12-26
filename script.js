@@ -1,5 +1,5 @@
 // Вставьте ссылку на фото между кавычками в следующей строке.
-const PHOTO_URL = "https://i.oneme.ru/i?r=B09HQN0Qr3SEKX3_pN27w6-CEjBiettog6jGti9uUc0yRwd2wHg1bw9SyM7Nrp0rW4BGw1tcaYwjGUFJImwR8Zfs7Ecm6EZrQlSAJiYgD0o&expires=1795815431565&fn=w_480";
+const PHOTO_URL = "https://raw.githubusercontent.com/andreimaster399/DictNewWords/refs/heads/main/assets/icondnw.png";
 // Ссылки для кнопок задаются в href соответствующих элементов в index.html.
 for (const id of ["download-link", "source-link"]) {
   const link = document.getElementById(id);
